@@ -1,0 +1,1 @@
+API_KEY = "228c1b46de03456fb15bf42b53caad2f"
